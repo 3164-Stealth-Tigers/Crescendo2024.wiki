@@ -1,5 +1,9 @@
 content
 
-# heading 1
+# Config environment
 
-# heading 2
+# git basics (pull code, publish changes)
+
+# testing code locally
+
+#push to Robot
